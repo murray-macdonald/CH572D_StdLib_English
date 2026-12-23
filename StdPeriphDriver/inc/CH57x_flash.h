@@ -18,7 +18,7 @@ extern "C" {
 #endif
 
 /**
- * @brief   ∂¡»°Flash-ROM
+ * @brief   Read Flash-ROM
  *
  * @param   StartAddr   - read address
  * @param   Buffer      - read buffer

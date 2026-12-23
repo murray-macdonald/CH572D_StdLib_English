@@ -55,13 +55,17 @@ The CH572 microcontroller documentation and library files originally contain Chi
 
 ## Usage
 
-Once files are translated, they can be:
-1. Used directly in your projects
-2. Copied to your MounRiver Studio template directory to be used as the default for new projects
+You can use the translated files in two ways.
+1. Replace the corresponding original files in your projects.
+2. Copy them to your MounRiver Studio template directory to use them by default in new projects.
 
 ## Original Source
 
 These files are based on the original CH572 library code provided by WCH (Nanjing Qinheng Microelectronics Co., Ltd.).
+
+## Testing
+
+Claude translated the Chinese comments into English. The translated files have had limited testing and the comments may contain errors. Verify hardware-specific details against the original WCH documentation before relying on them.
 
 ## Copyright Notice
 
